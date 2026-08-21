@@ -1,0 +1,18 @@
+{
+  "name": "dsh-conservative-anchor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Conservative two-stage first-request anchor preset for DeepSeek Harness",
+  "scripts": {
+    "test": "node --test preset/tool-bootstrap.test.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "deepseek-v4-pro",
+    "agent-preset"
+  ],
+  "license": "MIT"
+}
+

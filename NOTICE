@@ -1,0 +1,10 @@
+This project contains an agent preset composition derived from the Standard
+preset in deepseek-ai/deepseek-harness, distributed under the MIT License.
+
+The two-stage first-request anchoring design is inspired by the community
+project xiaobright/dsh-anchored-standard, distributed under the MIT License.
+
+DeepSeek and DeepSeek Harness are trademarks or projects of their respective
+owners. This repository is a community project and is not affiliated with or
+endorsed by DeepSeek.
+
