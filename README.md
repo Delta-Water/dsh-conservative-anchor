@@ -85,4 +85,3 @@ composition 快照；升级 Harness 后请与新版官方 Standard preset 对比
 Preset composition 派生自
 [`deepseek-ai/deepseek-harness`](https://github.com/deepseek-ai/deepseek-harness)
 的 Standard preset。详见 [NOTICE](NOTICE)。项目使用 MIT License。
-
